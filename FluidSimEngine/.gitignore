@@ -1,0 +1,21 @@
+# --- Xcode Specifics ---
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdata
+*.xccheckout
+*.apple_extensions
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# --- Compiled Files ---
+*.o
+*.obj
+*.out
+*.app
+*.DS_Store
+
+# --- Metal/GPU Binaries ---
+*.metallib
+*.metalbinned

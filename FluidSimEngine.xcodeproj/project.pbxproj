@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F821E0822F5EB2E600BCD835 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F821E0812F5EB2E600BCD835 /* Metal.framework */; };
+		F821E0842F5EB2F000BCD835 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F821E0832F5EB2F000BCD835 /* Foundation.framework */; };
+		F821E0862F5EB2FF00BCD835 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F821E0852F5EB2FF00BCD835 /* QuartzCore.framework */; };
+		F821E0882F5EB30600BCD835 /* MetalPerformanceShadersGraph.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F821E0872F5EB30600BCD835 /* MetalPerformanceShadersGraph.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		F821E0742F5EB0B600BCD835 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -20,6 +27,10 @@
 
 /* Begin PBXFileReference section */
 		F821E0762F5EB0B600BCD835 /* FluidSimEngine */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = FluidSimEngine; sourceTree = BUILT_PRODUCTS_DIR; };
+		F821E0812F5EB2E600BCD835 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		F821E0832F5EB2F000BCD835 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		F821E0852F5EB2FF00BCD835 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		F821E0872F5EB30600BCD835 /* MetalPerformanceShadersGraph.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalPerformanceShadersGraph.framework; path = System/Library/Frameworks/MetalPerformanceShadersGraph.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -35,6 +46,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F821E0882F5EB30600BCD835 /* MetalPerformanceShadersGraph.framework in Frameworks */,
+				F821E0862F5EB2FF00BCD835 /* QuartzCore.framework in Frameworks */,
+				F821E0842F5EB2F000BCD835 /* Foundation.framework in Frameworks */,
+				F821E0822F5EB2E600BCD835 /* Metal.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -45,6 +60,7 @@
 			isa = PBXGroup;
 			children = (
 				F821E0782F5EB0B600BCD835 /* FluidSimEngine */,
+				F821E0802F5EB2E600BCD835 /* Frameworks */,
 				F821E0772F5EB0B600BCD835 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -55,6 +71,17 @@
 				F821E0762F5EB0B600BCD835 /* FluidSimEngine */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F821E0802F5EB2E600BCD835 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F821E0872F5EB30600BCD835 /* MetalPerformanceShadersGraph.framework */,
+				F821E0852F5EB2FF00BCD835 /* QuartzCore.framework */,
+				F821E0832F5EB2F000BCD835 /* Foundation.framework */,
+				F821E0812F5EB2E600BCD835 /* Metal.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -246,9 +273,11 @@
 		F821E07E2F5EB0B600BCD835 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++23";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = S5FK4UY99K;
 				ENABLE_HARDENED_RUNTIME = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/metal-cpp";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Debug;
@@ -256,9 +285,11 @@
 		F821E07F2F5EB0B600BCD835 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++23";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = S5FK4UY99K;
 				ENABLE_HARDENED_RUNTIME = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/metal-cpp";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Release;
